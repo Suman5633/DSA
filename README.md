@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Suman5633/DSA/tree/master/0231-power-of-two) |
 | [0279-perfect-squares](https://github.com/Suman5633/DSA/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/Suman5633/DSA/tree/master/0319-bulb-switcher) |
+| [0343-integer-break](https://github.com/Suman5633/DSA/tree/master/0343-integer-break) |
 | [1201-ugly-number-iii](https://github.com/Suman5633/DSA/tree/master/1201-ugly-number-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Suman5633/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Suman5633/DSA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/Suman5633/DSA/tree/master/0279-perfect-squares) |
+| [0343-integer-break](https://github.com/Suman5633/DSA/tree/master/0343-integer-break) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Suman5633/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Suman5633/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Knapsack Problem
