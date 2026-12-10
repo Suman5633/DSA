@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Suman5633/DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Suman5633/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Suman5633/DSA/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/Suman5633/DSA/tree/master/0392-is-subsequence) |
 | [0709-to-lower-case](https://github.com/Suman5633/DSA/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/Suman5633/DSA/tree/master/0771-jewels-and-stones) |
 | [0791-custom-sort-string](https://github.com/Suman5633/DSA/tree/master/0791-custom-sort-string) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0189-rotate-array](https://github.com/Suman5633/DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Suman5633/DSA/tree/master/0202-happy-number) |
+| [0392-is-subsequence](https://github.com/Suman5633/DSA/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/Suman5633/DSA/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/Suman5633/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [1089-duplicate-zeros](https://github.com/Suman5633/DSA/tree/master/1089-duplicate-zeros) |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Suman5633/DSA/tree/master/0055-jump-game) |
 | [0279-perfect-squares](https://github.com/Suman5633/DSA/tree/master/0279-perfect-squares) |
 | [0343-integer-break](https://github.com/Suman5633/DSA/tree/master/0343-integer-break) |
+| [0392-is-subsequence](https://github.com/Suman5633/DSA/tree/master/0392-is-subsequence) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Suman5633/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Suman5633/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Suman5633/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
