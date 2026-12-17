@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Suman5633/DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Suman5633/DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Suman5633/DSA/tree/master/0056-merge-intervals) |
+| [0057-insert-interval](https://github.com/Suman5633/DSA/tree/master/0057-insert-interval) |
 | [0073-set-matrix-zeroes](https://github.com/Suman5633/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0134-gas-station](https://github.com/Suman5633/DSA/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/Suman5633/DSA/tree/master/0135-candy) |
