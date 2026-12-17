@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Suman5633/DSA/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/Suman5633/DSA/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Suman5633/DSA/tree/master/0200-number-of-islands) |
+| [0228-summary-ranges](https://github.com/Suman5633/DSA/tree/master/0228-summary-ranges) |
 | [0274-h-index](https://github.com/Suman5633/DSA/tree/master/0274-h-index) |
 | [0318-maximum-product-of-word-lengths](https://github.com/Suman5633/DSA/tree/master/0318-maximum-product-of-word-lengths) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Suman5633/DSA/tree/master/0380-insert-delete-getrandom-o1) |
